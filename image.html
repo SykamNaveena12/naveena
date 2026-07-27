@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <form class="card" action="#" method="post" novalidate>
+      <h1 class="title">Student Login</h1>
+
+      <label for="student-id">Student ID</label>
+      <input id="student-id" name="student_id" type="text" placeholder="e.g. 2021001" pattern="\d+" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@school.edu" required>
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" minlength="6" required>
+
+      <div class="row">
+        <label class="remember"><input type="checkbox" name="remember"> Remember me</label>
+        <button class="btn" type="submit">Sign In</button>
+      </div>
+
+      <p class="help">Forgot password? Contact the administration.</p>
+    </form>
+  </div>
+</body>
+</html>
